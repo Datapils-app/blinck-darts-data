@@ -1,6 +1,6 @@
 {
  "season": "2026/2027",
- "updated": "2026-11-03",
+ "updated": "2026-11-17",
  "teams": [
   {
    "id": "A",
@@ -11,9 +11,9 @@
     "Peter",
     "Ronnie"
    ],
-   "played": 3,
-   "points": 6,
-   "games": 23
+   "played": 4,
+   "points": 7,
+   "games": 28
   },
   {
    "id": "B",
@@ -37,9 +37,9 @@
     "Piet",
     "Koen"
    ],
-   "played": 2,
-   "points": 0,
-   "games": 5
+   "played": 3,
+   "points": 1,
+   "games": 10
   },
   {
    "id": "D",
@@ -50,9 +50,9 @@
     "Carien",
     "Hennie"
    ],
-   "played": 3,
+   "played": 4,
    "points": 4,
-   "games": 14
+   "games": 18
   },
   {
    "id": "E",
@@ -62,9 +62,9 @@
     "Robbert",
     "Rick"
    ],
-   "played": 3,
-   "points": 4,
-   "games": 16
+   "played": 4,
+   "points": 5,
+   "games": 21
   },
   {
    "id": "F",
@@ -87,9 +87,9 @@
     "Fred",
     "Saïd"
    ],
-   "played": 3,
-   "points": 2,
-   "games": 14
+   "played": 4,
+   "points": 3,
+   "games": 19
   },
   {
    "id": "H",
@@ -100,9 +100,9 @@
     "Hans",
     "Stephan"
    ],
-   "played": 3,
-   "points": 2,
-   "games": 13
+   "played": 4,
+   "points": 4,
+   "games": 19
   }
  ],
  "rounds": [
@@ -195,7 +195,7 @@
     {
      "home": "A",
      "away": "E",
-     "score": null
+     "score": "5–5"
     },
     {
      "home": "B",
@@ -205,12 +205,12 @@
     {
      "home": "C",
      "away": "G",
-     "score": null
+     "score": "5–5"
     },
     {
      "home": "D",
      "away": "H",
-     "score": null
+     "score": "4–6"
     }
    ]
   },
@@ -810,11 +810,42 @@
       "count": 1
      }
     ]
+   },
+   {
+    "date": "2026-11-17",
+    "highScore": [
+     {
+      "player": "Sjoerd Jorritsma",
+      "value": 180,
+      "count": 1
+     },
+     {
+      "player": "Hans Peels",
+      "value": 140,
+      "count": 1
+     },
+     {
+      "player": "Koen vd Pol",
+      "value": 140,
+      "count": 1
+     },
+     {
+      "player": "Rick Reinds",
+      "value": 133,
+      "count": 1
+     }
+    ],
+    "highFinish": []
    }
   ],
   "highScore": [
    {
     "player": "Dorus Besselink",
+    "value": 180,
+    "count": 1
+   },
+   {
+    "player": "Sjoerd Jorritsma",
     "value": 180,
     "count": 1
    },
@@ -825,6 +856,11 @@
    },
    {
     "player": "Hans Peels",
+    "value": 140,
+    "count": 3
+   },
+   {
+    "player": "Koen vd Pol",
     "value": 140,
     "count": 2
    },
@@ -840,11 +876,6 @@
    },
    {
     "player": "Henny v Eijk",
-    "value": 140,
-    "count": 1
-   },
-   {
-    "player": "Koen vd Pol",
     "value": 140,
     "count": 1
    },
@@ -866,6 +897,11 @@
    {
     "player": "Mike v Peuflik",
     "value": 138,
+    "count": 1
+   },
+   {
+    "player": "Rick Reinds",
+    "value": 133,
     "count": 1
    },
    {
