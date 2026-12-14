@@ -1,6 +1,6 @@
 {
  "season": "2026/2027",
- "updated": "2026-11-17",
+ "updated": "2026-12-01",
  "teams": [
   {
    "id": "A",
@@ -11,9 +11,9 @@
     "Peter",
     "Ronnie"
    ],
-   "played": 4,
-   "points": 7,
-   "games": 28
+   "played": 5,
+   "points": 9,
+   "games": 34
   },
   {
    "id": "B",
@@ -25,7 +25,7 @@
     "Mike",
     "Marij"
    ],
-   "played": 2,
+   "played": 3,
    "points": 0,
    "games": 8
   },
@@ -37,9 +37,9 @@
     "Piet",
     "Koen"
    ],
-   "played": 3,
-   "points": 1,
-   "games": 10
+   "played": 4,
+   "points": 2,
+   "games": 15
   },
   {
    "id": "D",
@@ -50,9 +50,9 @@
     "Carien",
     "Hennie"
    ],
-   "played": 4,
-   "points": 4,
-   "games": 18
+   "played": 5,
+   "points": 6,
+   "games": 24
   },
   {
    "id": "E",
@@ -62,9 +62,9 @@
     "Robbert",
     "Rick"
    ],
-   "played": 4,
-   "points": 5,
-   "games": 21
+   "played": 5,
+   "points": 6,
+   "games": 26
   },
   {
    "id": "F",
@@ -74,9 +74,9 @@
     "Mike",
     "Tim"
    ],
-   "played": 3,
+   "played": 4,
    "points": 4,
-   "games": 17
+   "games": 21
   },
   {
    "id": "G",
@@ -87,9 +87,9 @@
     "Fred",
     "Saïd"
    ],
-   "played": 4,
+   "played": 5,
    "points": 3,
-   "games": 19
+   "games": 23
   },
   {
    "id": "H",
@@ -100,9 +100,9 @@
     "Hans",
     "Stephan"
    ],
-   "played": 4,
-   "points": 4,
-   "games": 19
+   "played": 5,
+   "points": 6,
+   "games": 29
   }
  ],
  "rounds": [
@@ -222,22 +222,22 @@
     {
      "home": "A",
      "away": "F",
-     "score": null
+     "score": "6–4"
     },
     {
      "home": "B",
      "away": "H",
-     "score": null
+     "score": "0–10"
     },
     {
      "home": "C",
      "away": "E",
-     "score": null
+     "score": "5–5"
     },
     {
      "home": "D",
      "away": "G",
-     "score": null
+     "score": "6–4"
     }
    ]
   },
@@ -836,6 +836,53 @@
      }
     ],
     "highFinish": []
+   },
+   {
+    "date": "2026-12-01",
+    "highScore": [
+     {
+      "player": "Ted Peels",
+      "value": 180,
+      "count": 1
+     },
+     {
+      "player": "Tini v Delft",
+      "value": 140,
+      "count": 2
+     },
+     {
+      "player": "Hans Peels",
+      "value": 140,
+      "count": 1
+     },
+     {
+      "player": "Henri de Bont",
+      "value": 140,
+      "count": 1
+     },
+     {
+      "player": "Dorus Besselink",
+      "value": 140,
+      "count": 1
+     },
+     {
+      "player": "Rick Reinds",
+      "value": 133,
+      "count": 1
+     }
+    ],
+    "highFinish": [
+     {
+      "player": "Tini v Delft",
+      "value": 124,
+      "count": 1
+     },
+     {
+      "player": "Henny v Eijk",
+      "value": 110,
+      "count": 1
+     }
+    ]
    }
   ],
   "highScore": [
@@ -850,6 +897,11 @@
     "count": 1
    },
    {
+    "player": "Ted Peels",
+    "value": 180,
+    "count": 1
+   },
+   {
     "player": "Gijs v Dinther",
     "value": 153,
     "count": 1
@@ -857,7 +909,17 @@
    {
     "player": "Hans Peels",
     "value": 140,
+    "count": 4
+   },
+   {
+    "player": "Tini v Delft",
+    "value": 140,
     "count": 3
+   },
+   {
+    "player": "Dorus Besselink",
+    "value": 140,
+    "count": 2
    },
    {
     "player": "Koen vd Pol",
@@ -870,12 +932,12 @@
     "count": 2
    },
    {
-    "player": "Dorus Besselink",
+    "player": "Henny v Eijk",
     "value": 140,
     "count": 1
    },
    {
-    "player": "Henny v Eijk",
+    "player": "Henri de Bont",
     "value": 140,
     "count": 1
    },
@@ -890,11 +952,6 @@
     "count": 1
    },
    {
-    "player": "Tini v Delft",
-    "value": 140,
-    "count": 1
-   },
-   {
     "player": "Mike v Peuflik",
     "value": 138,
     "count": 1
@@ -902,7 +959,7 @@
    {
     "player": "Rick Reinds",
     "value": 133,
-    "count": 1
+    "count": 2
    },
    {
     "player": "Lesly de Bont",
@@ -911,6 +968,16 @@
    }
   ],
   "highFinish": [
+   {
+    "player": "Tini v Delft",
+    "value": 124,
+    "count": 1
+   },
+   {
+    "player": "Henny v Eijk",
+    "value": 110,
+    "count": 1
+   },
    {
     "player": "Henny v Eijk",
     "value": 104,
