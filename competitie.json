@@ -1,6 +1,6 @@
 {
  "season": "2026/2027",
- "updated": "2026-12-15",
+ "updated": "2026-12-29",
  "teams": [
   {
    "id": "A",
@@ -11,9 +11,9 @@
     "Peter",
     "Ronnie"
    ],
-   "played": 6,
-   "points": 11,
-   "games": 42
+   "played": 7,
+   "points": 13,
+   "games": 50
   },
   {
    "id": "B",
@@ -25,9 +25,9 @@
     "Mike",
     "Marij"
    ],
-   "played": 4,
+   "played": 5,
    "points": 0,
-   "games": 12
+   "games": 15
   },
   {
    "id": "C",
@@ -37,9 +37,9 @@
     "Piet",
     "Koen"
    ],
-   "played": 5,
-   "points": 2,
-   "games": 18
+   "played": 6,
+   "points": 3,
+   "games": 23
   },
   {
    "id": "D",
@@ -50,9 +50,9 @@
     "Carien",
     "Hennie"
    ],
-   "played": 6,
+   "played": 7,
    "points": 8,
-   "games": 30
+   "games": 33
   },
   {
    "id": "E",
@@ -62,9 +62,9 @@
     "Robbert",
     "Rick"
    ],
-   "played": 6,
-   "points": 8,
-   "games": 32
+   "played": 7,
+   "points": 10,
+   "games": 39
   },
   {
    "id": "F",
@@ -74,9 +74,9 @@
     "Mike",
     "Tim"
    ],
-   "played": 5,
-   "points": 4,
-   "games": 25
+   "played": 6,
+   "points": 5,
+   "games": 30
   },
   {
    "id": "G",
@@ -87,9 +87,9 @@
     "Fred",
     "Saïd"
    ],
-   "played": 6,
-   "points": 3,
-   "games": 25
+   "played": 7,
+   "points": 5,
+   "games": 32
   },
   {
    "id": "H",
@@ -100,9 +100,9 @@
     "Hans",
     "Stephan"
    ],
-   "played": 6,
+   "played": 7,
    "points": 8,
-   "games": 36
+   "games": 38
   }
  ],
  "rounds": [
@@ -276,22 +276,22 @@
     {
      "home": "A",
      "away": "H",
-     "score": null
+     "score": "8–2"
     },
     {
      "home": "B",
      "away": "G",
-     "score": null
+     "score": "3–7"
     },
     {
      "home": "C",
      "away": "F",
-     "score": null
+     "score": "5–5"
     },
     {
      "home": "D",
      "away": "E",
-     "score": null
+     "score": "3–7"
     }
    ]
   },
@@ -299,7 +299,18 @@
    "id": "inh1",
    "date": "2027-01-05",
    "type": "inhaal",
-   "matches": []
+   "matches": [
+    {
+     "home": "B",
+     "away": "C",
+     "score": null
+    },
+    {
+     "home": "B",
+     "away": "F",
+     "score": null
+    }
+   ]
   },
   {
    "id": "c8",
@@ -920,6 +931,27 @@
       "count": 1
      }
     ]
+   },
+   {
+    "date": "2026-12-29",
+    "highScore": [
+     {
+      "player": "Rick Reinds",
+      "value": 140,
+      "count": 1
+     },
+     {
+      "player": "Gijs v Dinther",
+      "value": 140,
+      "count": 1
+     },
+     {
+      "player": "Mike van Dinther",
+      "value": 140,
+      "count": 1
+     }
+    ],
+    "highFinish": []
    }
   ],
   "highScore": [
@@ -974,12 +1006,17 @@
     "count": 2
    },
    {
+    "player": "Rick Reinds",
+    "value": 140,
+    "count": 2
+   },
+   {
     "player": "Sjoerd Jorritsma",
     "value": 140,
     "count": 2
    },
    {
-    "player": "Henny v Eijk",
+    "player": "Gijs v Dinther",
     "value": 140,
     "count": 1
    },
@@ -994,7 +1031,7 @@
     "count": 1
    },
    {
-    "player": "Rick Reinds",
+    "player": "Mike van Dinther",
     "value": 140,
     "count": 1
    },
@@ -1048,6 +1085,11 @@
    {
     "player": "Koen vd Pol",
     "value": 80,
+    "count": 1
+   },
+   {
+    "player": "180 1x 140 2x",
+    "value": 76,
     "count": 1
    },
    {
